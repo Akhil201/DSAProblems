@@ -19,7 +19,6 @@ public class StackProblems {
 
     public String makeStringGreat(String input) {
 
-        String str = input;
         char[] expChars = input.toCharArray();
         Stack<Character> retnStk = new Stack<>();
         for(int i=0; i < expChars.length; i++) {
